@@ -1,0 +1,23 @@
+{
+  "name": "okraina-colony",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "promo": "python3 scripts/make-promo.py"
+  },
+  "devDependencies": {
+    "@fontsource/rubik": "^5.2.5",
+    "@fontsource/russo-one": "^5.2.5",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  },
+  "dependencies": {
+    "lucide": "^1.93.0"
+  }
+}
